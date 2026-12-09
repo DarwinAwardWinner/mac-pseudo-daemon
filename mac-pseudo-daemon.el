@@ -1,4 +1,4 @@
-;;; mac-pseudo-daemon.el --- Daemon mode that plays nice with Mac OS.
+;;; mac-pseudo-daemon.el --- Daemon mode that plays nice with Mac OS.  -*- lexical-binding: t; -*-
 
 ;; Author: Ryan C. Thompson
 ;; URL: https://github.com/DarwinAwardWinner/mac-pseudo-daemon
@@ -41,6 +41,8 @@
 ;;; Code:
 
 (require 'cl-lib)
+
+(declare-function ns-hide-emacs "nsfns.m" (on))
 
 ;;;###autoload
 (defgroup mac-pseudo-daemon nil
